@@ -13,7 +13,7 @@ A complete, ready-to-use Second Brain system for [Obsidian](https://obsidian.md)
 ### Option 1: Clone and Open in Obsidian
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/second-brain-obsidian.git
+git clone https://github.com/dontoisme/second-brain-obsidian.git
 cd second-brain-obsidian
 ```
 
